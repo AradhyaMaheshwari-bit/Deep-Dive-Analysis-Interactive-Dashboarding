@@ -1,5 +1,4 @@
-# 📊 Sales Performance Dashboard using Power BI — Deep Dive Analysis
-
+# 📊 Sales Performance Dashboard using Power BI
 <div align="center">
 
 ## 🚀 Interactive Business Intelligence Dashboard
